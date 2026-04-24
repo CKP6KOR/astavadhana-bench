@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Configs with real API keys/endpoints — keep local only
+configs/default.yaml
+configs/models.yaml
+
+# Environment variables
+.env
+.env.*
+
+# Spec / design docs (not part of the benchmark)
+avadhanabench-eval-framework-*.md
+
+# Private files
+private.pptx

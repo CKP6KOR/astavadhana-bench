@@ -1,0 +1,19 @@
+# AvadhānaBench default configuration
+# Copy this file to default.yaml and fill in your values:
+#   cp default.yaml.example default.yaml
+
+model:
+  name: "gpt-5"
+  api_key_env: "AZURE_OPENAI_API_KEY"
+  azure_endpoint: "https://your-azure-endpoint.openai.azure.com/"
+  api_version: "2024-10-21"
+  temperature: 1
+  max_tokens: 16384
+
+session:
+  rounds: 3
+  slots: 8
+
+paths:
+  data: "data/pilot_sessions.json"
+  results: "results"

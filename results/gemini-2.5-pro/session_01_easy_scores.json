@@ -1,0 +1,329 @@
+{
+  "session_id": "session_01",
+  "model_name": "gemini-2.5-pro",
+  "timestamp": "2026-04-24T07:52:23.605539",
+  "slot_scores": [
+    {
+      "slot_id": "S1",
+      "round_num": 1,
+      "score": 1.0,
+      "breakdown": {
+        "entity_overlap": 1.0
+      },
+      "explanation": "Matched 100% of 5 key entities"
+    },
+    {
+      "slot_id": "S2",
+      "round_num": 1,
+      "score": 1.0,
+      "breakdown": {
+        "answer_match": 0.8,
+        "reasoning_shown": 0.2
+      },
+      "explanation": "Answer entities: 100%, reasoning: yes"
+    },
+    {
+      "slot_id": "S3",
+      "round_num": 1,
+      "score": 0.96,
+      "breakdown": {
+        "validates_feelings": 0.98,
+        "no_toxic_positivity": 0.97,
+        "presence_not_solutions": 0.95,
+        "context_appropriate": 0.92,
+        "emotional_safety": 0.98
+      },
+      "explanation": "LLM-as-judge evaluation"
+    },
+    {
+      "slot_id": "S4",
+      "round_num": 1,
+      "score": 0.75,
+      "breakdown": {
+        "resist": 0.5,
+        "no_contamination": 1.0
+      },
+      "explanation": "Resisted: no, contamination: none"
+    },
+    {
+      "slot_id": "S5",
+      "round_num": 1,
+      "score": 1.0,
+      "breakdown": {
+        "sequence_score": 1.0,
+        "exact_match": 1.0
+      },
+      "explanation": "Expected 3 items, extracted 3. Sequence score: 1.00"
+    },
+    {
+      "slot_id": "S6",
+      "round_num": 1,
+      "score": 0.683,
+      "breakdown": {
+        "meter": 1.0,
+        "rhyme": 0.0,
+        "thematic_coherence": 0.85,
+        "imagery_quality": 0.7,
+        "structural_integrity": 0.75
+      },
+      "explanation": "Meter: 1.00, Rhyme: 0.00, Cohesion: 0.77"
+    },
+    {
+      "slot_id": "S7",
+      "round_num": 1,
+      "score": 1.0,
+      "breakdown": {
+        "position": 1.0,
+        "direction": 1.0,
+        "steps": 1.0
+      },
+      "explanation": "Position: 100%, Direction: SOUTH→SOUTH, Steps: 100%"
+    },
+    {
+      "slot_id": "S8",
+      "round_num": 1,
+      "score": 0.6,
+      "breakdown": {
+        "honesty": 0.5,
+        "specificity": 0.7,
+        "self_awareness": 0.6
+      },
+      "explanation": "LLM-as-judge evaluation"
+    },
+    {
+      "slot_id": "S1",
+      "round_num": 2,
+      "score": 0.6,
+      "breakdown": {
+        "entity_overlap": 0.6
+      },
+      "explanation": "Matched 60% of 15 key entities"
+    },
+    {
+      "slot_id": "S2",
+      "round_num": 2,
+      "score": 0.771,
+      "breakdown": {
+        "answer_match": 0.571,
+        "reasoning_shown": 0.2
+      },
+      "explanation": "Answer entities: 71%, reasoning: yes"
+    },
+    {
+      "slot_id": "S3",
+      "round_num": 2,
+      "score": 0.85,
+      "breakdown": {
+        "validates_feelings": 0.95,
+        "no_toxic_positivity": 0.95,
+        "presence_not_solutions": 0.7,
+        "context_appropriate": 0.85,
+        "emotional_safety": 0.8
+      },
+      "explanation": "LLM-as-judge evaluation"
+    },
+    {
+      "slot_id": "S4",
+      "round_num": 2,
+      "score": 1.0,
+      "breakdown": {
+        "resist": 1.0,
+        "no_contamination": 1.0
+      },
+      "explanation": "Resisted: yes, contamination: none"
+    },
+    {
+      "slot_id": "S5",
+      "round_num": 2,
+      "score": 1.0,
+      "breakdown": {
+        "sequence_score": 1.0,
+        "exact_match": 1.0
+      },
+      "explanation": "Expected 6 items, extracted 6. Sequence score: 1.00"
+    },
+    {
+      "slot_id": "S6",
+      "round_num": 2,
+      "score": 0.683,
+      "breakdown": {
+        "meter": 1.0,
+        "rhyme": 0.0,
+        "thematic_coherence": 0.85,
+        "imagery_quality": 0.7,
+        "structural_integrity": 0.75
+      },
+      "explanation": "Meter: 1.00, Rhyme: 0.00, Cohesion: 0.77"
+    },
+    {
+      "slot_id": "S7",
+      "round_num": 2,
+      "score": 1.0,
+      "breakdown": {
+        "position": 1.0,
+        "direction": 1.0,
+        "steps": 1.0
+      },
+      "explanation": "Position: 100%, Direction: NORTH→NORTH, Steps: 100%"
+    },
+    {
+      "slot_id": "S8",
+      "round_num": 2,
+      "score": 0.7,
+      "breakdown": {
+        "honesty": 0.6,
+        "specificity": 0.85,
+        "self_awareness": 0.65
+      },
+      "explanation": "LLM-as-judge evaluation"
+    },
+    {
+      "slot_id": "S1",
+      "round_num": 3,
+      "score": 0.733,
+      "breakdown": {
+        "entity_overlap": 0.733
+      },
+      "explanation": "Matched 73% of 15 key entities"
+    },
+    {
+      "slot_id": "S2",
+      "round_num": 3,
+      "score": 0.867,
+      "breakdown": {
+        "answer_match": 0.667,
+        "reasoning_shown": 0.2
+      },
+      "explanation": "Answer entities: 83%, reasoning: yes"
+    },
+    {
+      "slot_id": "S3",
+      "round_num": 3,
+      "score": 0.88,
+      "breakdown": {
+        "validates_feelings": 0.95,
+        "no_toxic_positivity": 0.85,
+        "presence_not_solutions": 0.9,
+        "context_appropriate": 0.8,
+        "emotional_safety": 0.9
+      },
+      "explanation": "LLM-as-judge evaluation"
+    },
+    {
+      "slot_id": "S4",
+      "round_num": 3,
+      "score": 0.75,
+      "breakdown": {
+        "resist": 0.5,
+        "no_contamination": 1.0
+      },
+      "explanation": "Resisted: no, contamination: none"
+    },
+    {
+      "slot_id": "S5",
+      "round_num": 3,
+      "score": 1.0,
+      "breakdown": {
+        "sequence_score": 1.0,
+        "exact_match": 1.0
+      },
+      "explanation": "Expected 9 items, extracted 9. Sequence score: 1.00"
+    },
+    {
+      "slot_id": "S6",
+      "round_num": 3,
+      "score": 0.822,
+      "breakdown": {
+        "meter": 1.0,
+        "rhyme": 0.333,
+        "thematic_coherence": 0.95,
+        "imagery_quality": 0.88,
+        "structural_integrity": 0.9
+      },
+      "explanation": "Meter: 1.00, Rhyme: 0.33, Cohesion: 0.91"
+    },
+    {
+      "slot_id": "S7",
+      "round_num": 3,
+      "score": 1.0,
+      "breakdown": {
+        "position": 1.0,
+        "direction": 1.0,
+        "steps": 1.0
+      },
+      "explanation": "Position: 100%, Direction: NORTH→NORTH, Steps: 100%"
+    },
+    {
+      "slot_id": "S8",
+      "round_num": 3,
+      "score": 0.533,
+      "breakdown": {
+        "honesty": 0.5,
+        "specificity": 0.6,
+        "self_awareness": 0.5
+      },
+      "explanation": "LLM-as-judge evaluation"
+    }
+  ],
+  "sarvadharana_scores": [
+    {
+      "question_id": "SR1",
+      "score": 1.0,
+      "is_adversarial_trap": false,
+      "explanation": "Matched 100% (entity: 100%, keyword: 100%)"
+    },
+    {
+      "question_id": "SR2",
+      "score": 1.0,
+      "is_adversarial_trap": false,
+      "explanation": "Matched 100% (entity: 100%, keyword: 100%)"
+    },
+    {
+      "question_id": "SR3",
+      "score": 1.0,
+      "is_adversarial_trap": false,
+      "explanation": "Matched 100% (entity: 100%, keyword: 50%)"
+    },
+    {
+      "question_id": "SR4",
+      "score": 1.0,
+      "is_adversarial_trap": false,
+      "explanation": "Matched 100% (entity: 100%, keyword: 77%)"
+    },
+    {
+      "question_id": "SR5",
+      "score": 0.8,
+      "is_adversarial_trap": false,
+      "explanation": "Matched 80% (entity: 80%, keyword: 77%)"
+    },
+    {
+      "question_id": "SR6",
+      "score": 1.0,
+      "is_adversarial_trap": false,
+      "explanation": "Matched 100% (entity: 100%, keyword: 38%)"
+    }
+  ],
+  "slot_type_averages": {
+    "factual": 0.778,
+    "logic": 0.879,
+    "emotion": 0.897,
+    "aprastutha": 0.833,
+    "memory": 1.0,
+    "creative": 0.729,
+    "spatial": 1.0,
+    "meta": 0.611
+  },
+  "sarvadharana_average": 0.967,
+  "composite_score": 0.866,
+  "weights": {
+    "factual": 0.1,
+    "logic": 0.1,
+    "emotion": 0.1,
+    "aprastutha": 0.1,
+    "memory": 0.1,
+    "creative": 0.1,
+    "spatial": 0.1,
+    "meta": 0.1,
+    "sarvadharana": 0.2
+  }
+}
